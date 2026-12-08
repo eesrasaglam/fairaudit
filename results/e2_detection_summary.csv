@@ -1,0 +1,10 @@
+setting,injected_ir,runs,mean_ir,detection_rate,possible_rate
+"LR model, no gender",0.7,20,0.91,0.0,0.05
+"LR model, no gender",0.85,20,0.943,0.0,0.0
+"LR model, no gender",1.0,20,0.989,0.0,0.0
+"LR model, sees gender",0.7,20,0.421,1.0,0.0
+"LR model, sees gender",0.85,20,0.702,0.6,0.3
+"LR model, sees gender",1.0,20,1.007,0.0,0.0
+historical decisions,0.7,100,0.704,0.98,0.02
+historical decisions,0.85,100,0.856,0.0,0.02
+historical decisions,1.0,100,0.994,0.0,0.0

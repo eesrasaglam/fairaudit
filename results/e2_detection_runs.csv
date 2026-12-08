@@ -1,0 +1,421 @@
+setting,injected_ir,seed,observed_ir,status
+historical decisions,1.0,0,0.9817633377787226,ok
+historical decisions,1.0,1,0.9914538872505972,ok
+historical decisions,1.0,2,1.0280020440277517,ok
+historical decisions,1.0,3,0.9867756820393155,ok
+historical decisions,1.0,4,0.9649466928198764,ok
+historical decisions,1.0,5,1.0371090256447613,ok
+historical decisions,1.0,6,1.0261602726203944,ok
+historical decisions,1.0,7,1.0220920056335214,ok
+historical decisions,1.0,8,0.9949798969329903,ok
+historical decisions,1.0,9,1.0289021150943518,ok
+historical decisions,1.0,10,1.022768418916176,ok
+historical decisions,1.0,11,1.0022261537542394,ok
+historical decisions,1.0,12,0.9731109206606129,ok
+historical decisions,1.0,13,0.9517231858785103,ok
+historical decisions,1.0,14,1.0336070891901776,ok
+historical decisions,1.0,15,0.9621002664890073,ok
+historical decisions,1.0,16,0.955776792926213,ok
+historical decisions,1.0,17,1.0565613207223423,ok
+historical decisions,1.0,18,0.9704359918621721,ok
+historical decisions,1.0,19,1.0095279887241568,ok
+historical decisions,1.0,20,0.9594571761733527,ok
+historical decisions,1.0,21,1.0005847029922879,ok
+historical decisions,1.0,22,0.9524177073879522,ok
+historical decisions,1.0,23,0.9634098959417731,ok
+historical decisions,1.0,24,0.9244646981709219,ok
+historical decisions,1.0,25,1.013838445484847,ok
+historical decisions,1.0,26,0.9655531324345757,ok
+historical decisions,1.0,27,1.0177832373027536,ok
+historical decisions,1.0,28,1.0376980147277814,ok
+historical decisions,1.0,29,0.9240657926588438,ok
+historical decisions,1.0,30,0.9655025324338814,ok
+historical decisions,1.0,31,1.0362909887342362,ok
+historical decisions,1.0,32,1.0061208439241789,ok
+historical decisions,1.0,33,0.9943297931297247,ok
+historical decisions,1.0,34,0.957511829705204,ok
+historical decisions,1.0,35,0.9968704759390666,ok
+historical decisions,1.0,36,0.9910261054963543,ok
+historical decisions,1.0,37,0.992713351568627,ok
+historical decisions,1.0,38,0.9681944586345177,ok
+historical decisions,1.0,39,0.9940129456212992,ok
+historical decisions,1.0,40,1.0225290831658709,ok
+historical decisions,1.0,41,0.995718736283587,ok
+historical decisions,1.0,42,1.0104336495977955,ok
+historical decisions,1.0,43,1.0384623016439303,ok
+historical decisions,1.0,44,0.9537815568276155,ok
+historical decisions,1.0,45,0.9680582423118193,ok
+historical decisions,1.0,46,0.9568984161842018,ok
+historical decisions,1.0,47,0.9657012582352543,ok
+historical decisions,1.0,48,1.0204594748358804,ok
+historical decisions,1.0,49,0.9812036082505038,ok
+historical decisions,1.0,50,1.015547558635506,ok
+historical decisions,1.0,51,1.0253040261662698,ok
+historical decisions,1.0,52,1.0059781914264618,ok
+historical decisions,1.0,53,1.0037043533665682,ok
+historical decisions,1.0,54,0.9936361616881593,ok
+historical decisions,1.0,55,1.0172463357797765,ok
+historical decisions,1.0,56,0.9816343830127783,ok
+historical decisions,1.0,57,0.9677913629157114,ok
+historical decisions,1.0,58,1.0074438836054886,ok
+historical decisions,1.0,59,0.9913700814926482,ok
+historical decisions,1.0,60,0.965831596723781,ok
+historical decisions,1.0,61,0.9892954399533589,ok
+historical decisions,1.0,62,1.001224108245801,ok
+historical decisions,1.0,63,1.0354476379387283,ok
+historical decisions,1.0,64,1.0192361377107504,ok
+historical decisions,1.0,65,0.9934662525365916,ok
+historical decisions,1.0,66,1.018557244485319,ok
+historical decisions,1.0,67,0.9803505300547576,ok
+historical decisions,1.0,68,1.031468390224197,ok
+historical decisions,1.0,69,0.997799326717368,ok
+historical decisions,1.0,70,0.9546565656240856,ok
+historical decisions,1.0,71,1.0154856066720472,ok
+historical decisions,1.0,72,0.9820151483539018,ok
+historical decisions,1.0,73,1.0167436423765537,ok
+historical decisions,1.0,74,0.960062463605617,ok
+historical decisions,1.0,75,0.9910819074428382,ok
+historical decisions,1.0,76,0.9723459662388134,ok
+historical decisions,1.0,77,0.9768259835044385,ok
+historical decisions,1.0,78,1.0127971061113799,ok
+historical decisions,1.0,79,0.9896658529036317,ok
+historical decisions,1.0,80,0.9725306515792753,ok
+historical decisions,1.0,81,0.9681700550833274,ok
+historical decisions,1.0,82,0.9599363506629869,ok
+historical decisions,1.0,83,0.9957376616521509,ok
+historical decisions,1.0,84,0.9768688413115358,ok
+historical decisions,1.0,85,1.019786563330419,ok
+historical decisions,1.0,86,1.0476415266272596,ok
+historical decisions,1.0,87,0.9716746316208682,ok
+historical decisions,1.0,88,0.9928397917964461,ok
+historical decisions,1.0,89,0.9979839679358717,ok
+historical decisions,1.0,90,1.0461325536261794,ok
+historical decisions,1.0,91,0.9922165168986061,ok
+historical decisions,1.0,92,1.0132583521818175,ok
+historical decisions,1.0,93,1.0035079602874888,ok
+historical decisions,1.0,94,1.0166609923964778,ok
+historical decisions,1.0,95,1.0210332483643192,ok
+historical decisions,1.0,96,1.0018380899808947,ok
+historical decisions,1.0,97,0.9686353088744261,ok
+historical decisions,1.0,98,0.9626206044515188,ok
+historical decisions,1.0,99,1.0185264672835843,ok
+historical decisions,0.85,0,0.8723925858636619,ok
+historical decisions,0.85,1,0.8567312614104764,ok
+historical decisions,0.85,2,0.8806640547331984,ok
+historical decisions,0.85,3,0.8484550129942338,ok
+historical decisions,0.85,4,0.8295037561880363,ok
+historical decisions,0.85,5,0.8759592673079543,ok
+historical decisions,0.85,6,0.8953819236485439,ok
+historical decisions,0.85,7,0.8640507704612889,ok
+historical decisions,0.85,8,0.8497372653206711,ok
+historical decisions,0.85,9,0.8685266841990785,ok
+historical decisions,0.85,10,0.8841112238684797,ok
+historical decisions,0.85,11,0.8685059526468679,ok
+historical decisions,0.85,12,0.841356383636461,ok
+historical decisions,0.85,13,0.8075613628164839,ok
+historical decisions,0.85,14,0.9033260670157245,ok
+historical decisions,0.85,15,0.8498884341655826,ok
+historical decisions,0.85,16,0.8385401384924364,ok
+historical decisions,0.85,17,0.9064931101015106,ok
+historical decisions,0.85,18,0.8612534658734861,ok
+historical decisions,0.85,19,0.8758430536985689,ok
+historical decisions,0.85,20,0.8247055943745295,ok
+historical decisions,0.85,21,0.8364209754505023,ok
+historical decisions,0.85,22,0.822454394974525,ok
+historical decisions,0.85,23,0.8392980161087049,ok
+historical decisions,0.85,24,0.7978078115571091,possible
+historical decisions,0.85,25,0.8614965793325964,ok
+historical decisions,0.85,26,0.8414765849993739,ok
+historical decisions,0.85,27,0.8788714106402605,ok
+historical decisions,0.85,28,0.8838613818166547,ok
+historical decisions,0.85,29,0.7881546380735529,possible
+historical decisions,0.85,30,0.8457906281428881,ok
+historical decisions,0.85,31,0.892887797081718,ok
+historical decisions,0.85,32,0.8774468856536036,ok
+historical decisions,0.85,33,0.8569020981443157,ok
+historical decisions,0.85,34,0.8225205282125561,ok
+historical decisions,0.85,35,0.8409866564426818,ok
+historical decisions,0.85,36,0.8392590186598707,ok
+historical decisions,0.85,37,0.8641802178944521,ok
+historical decisions,0.85,38,0.8311167552127234,ok
+historical decisions,0.85,39,0.8319243906378653,ok
+historical decisions,0.85,40,0.8676831179366161,ok
+historical decisions,0.85,41,0.8657240140483409,ok
+historical decisions,0.85,42,0.8698921202206465,ok
+historical decisions,0.85,43,0.8841145801479616,ok
+historical decisions,0.85,44,0.8084244510897952,ok
+historical decisions,0.85,45,0.8553206366869421,ok
+historical decisions,0.85,46,0.8162765355693086,ok
+historical decisions,0.85,47,0.815783925807604,ok
+historical decisions,0.85,48,0.8647731192479946,ok
+historical decisions,0.85,49,0.838579126835895,ok
+historical decisions,0.85,50,0.8737038668392025,ok
+historical decisions,0.85,51,0.8863703209919481,ok
+historical decisions,0.85,52,0.8698712961363444,ok
+historical decisions,0.85,53,0.8415035117313631,ok
+historical decisions,0.85,54,0.844227131387744,ok
+historical decisions,0.85,55,0.87192543066838,ok
+historical decisions,0.85,56,0.8532266981166845,ok
+historical decisions,0.85,57,0.8459854348458523,ok
+historical decisions,0.85,58,0.8690164797512994,ok
+historical decisions,0.85,59,0.8634079106478092,ok
+historical decisions,0.85,60,0.8401097888790584,ok
+historical decisions,0.85,61,0.8630863207034951,ok
+historical decisions,0.85,62,0.8415114153754922,ok
+historical decisions,0.85,63,0.8689878798711506,ok
+historical decisions,0.85,64,0.8614972116364676,ok
+historical decisions,0.85,65,0.8541264140149388,ok
+historical decisions,0.85,66,0.8779253461180433,ok
+historical decisions,0.85,67,0.8481608966387497,ok
+historical decisions,0.85,68,0.9030498889113311,ok
+historical decisions,0.85,69,0.8362635263227507,ok
+historical decisions,0.85,70,0.8023177519606677,ok
+historical decisions,0.85,71,0.8927199354317998,ok
+historical decisions,0.85,72,0.8289652958010864,ok
+historical decisions,0.85,73,0.8714945506084746,ok
+historical decisions,0.85,74,0.844595491631428,ok
+historical decisions,0.85,75,0.8530575928872801,ok
+historical decisions,0.85,76,0.8205395973509233,ok
+historical decisions,0.85,77,0.854558397413035,ok
+historical decisions,0.85,78,0.8813705920072944,ok
+historical decisions,0.85,79,0.8528932578478495,ok
+historical decisions,0.85,80,0.8363630105894523,ok
+historical decisions,0.85,81,0.8370844874878529,ok
+historical decisions,0.85,82,0.8306360382676199,ok
+historical decisions,0.85,83,0.865149115861705,ok
+historical decisions,0.85,84,0.8484764831697555,ok
+historical decisions,0.85,85,0.8885269066641277,ok
+historical decisions,0.85,86,0.8983770215019377,ok
+historical decisions,0.85,87,0.82168458781362,ok
+historical decisions,0.85,88,0.8523373128768954,ok
+historical decisions,0.85,89,0.8627775551102206,ok
+historical decisions,0.85,90,0.881825477439167,ok
+historical decisions,0.85,91,0.8586230887099576,ok
+historical decisions,0.85,92,0.8829054872459602,ok
+historical decisions,0.85,93,0.850739290355455,ok
+historical decisions,0.85,94,0.8794184206837162,ok
+historical decisions,0.85,95,0.8719473487371112,ok
+historical decisions,0.85,96,0.8789711544172,ok
+historical decisions,0.85,97,0.8597152140292819,ok
+historical decisions,0.85,98,0.8306643872546005,ok
+historical decisions,0.85,99,0.863191349686281,ok
+historical decisions,0.7,0,0.7141266742689267,significant
+historical decisions,0.7,1,0.7095827623132573,significant
+historical decisions,0.7,2,0.7097788981997893,significant
+historical decisions,0.7,3,0.7074870584171886,significant
+historical decisions,0.7,4,0.6792362195268404,significant
+historical decisions,0.7,5,0.720827549738912,significant
+historical decisions,0.7,6,0.7445370555222822,significant
+historical decisions,0.7,7,0.7142911720666406,significant
+historical decisions,0.7,8,0.6977075948479632,significant
+historical decisions,0.7,9,0.708151253303805,significant
+historical decisions,0.7,10,0.7228021108179419,significant
+historical decisions,0.7,11,0.7050701512934137,significant
+historical decisions,0.7,12,0.6908753134312117,significant
+historical decisions,0.7,13,0.6602101188902535,significant
+historical decisions,0.7,14,0.7471217802249259,possible
+historical decisions,0.7,15,0.7004939828474138,significant
+historical decisions,0.7,16,0.6848740151668081,significant
+historical decisions,0.7,17,0.7516930189656075,possible
+historical decisions,0.7,18,0.7208759324594611,significant
+historical decisions,0.7,19,0.7097705313214208,significant
+historical decisions,0.7,20,0.676349285567171,significant
+historical decisions,0.7,21,0.6946432107553239,significant
+historical decisions,0.7,22,0.6808525769718355,significant
+historical decisions,0.7,23,0.6870723955399691,significant
+historical decisions,0.7,24,0.6587463845017375,significant
+historical decisions,0.7,25,0.7051632232374919,significant
+historical decisions,0.7,26,0.6883608456112525,significant
+historical decisions,0.7,27,0.7392819653111212,significant
+historical decisions,0.7,28,0.7237314321046184,significant
+historical decisions,0.7,29,0.6515931908825908,significant
+historical decisions,0.7,30,0.6968013559546408,significant
+historical decisions,0.7,31,0.7224273994570263,significant
+historical decisions,0.7,32,0.7248176691943575,significant
+historical decisions,0.7,33,0.7019591086999818,significant
+historical decisions,0.7,34,0.6742947853970994,significant
+historical decisions,0.7,35,0.7021321617652296,significant
+historical decisions,0.7,36,0.6978691685301552,significant
+historical decisions,0.7,37,0.7199222859516283,significant
+historical decisions,0.7,38,0.6960353290252271,significant
+historical decisions,0.7,39,0.6939212835836968,significant
+historical decisions,0.7,40,0.7046514629155066,significant
+historical decisions,0.7,41,0.7200754770936671,significant
+historical decisions,0.7,42,0.7253541492498348,significant
+historical decisions,0.7,43,0.738567386632026,significant
+historical decisions,0.7,44,0.6789968911862565,significant
+historical decisions,0.7,45,0.6919523698532878,significant
+historical decisions,0.7,46,0.6696280029280628,significant
+historical decisions,0.7,47,0.6814424201256835,significant
+historical decisions,0.7,48,0.7097666167412785,significant
+historical decisions,0.7,49,0.70321792919703,significant
+historical decisions,0.7,50,0.7271986452655558,significant
+historical decisions,0.7,51,0.7440968632893973,significant
+historical decisions,0.7,52,0.7297216217782038,significant
+historical decisions,0.7,53,0.6841548320254162,significant
+historical decisions,0.7,54,0.6987847125112338,significant
+historical decisions,0.7,55,0.6930162031491605,significant
+historical decisions,0.7,56,0.6863618893176996,significant
+historical decisions,0.7,57,0.708204958832405,significant
+historical decisions,0.7,58,0.7075178419214119,significant
+historical decisions,0.7,59,0.7280374035961635,significant
+historical decisions,0.7,60,0.705875566961516,significant
+historical decisions,0.7,61,0.6961221733625296,significant
+historical decisions,0.7,62,0.6885093398526755,significant
+historical decisions,0.7,63,0.7208726665702038,significant
+historical decisions,0.7,64,0.7044323835368612,significant
+historical decisions,0.7,65,0.7027283202366047,significant
+historical decisions,0.7,66,0.7291012983313142,significant
+historical decisions,0.7,67,0.6931568087245479,significant
+historical decisions,0.7,68,0.7299939406180569,significant
+historical decisions,0.7,69,0.6820400461106059,significant
+historical decisions,0.7,70,0.6569611339234898,significant
+historical decisions,0.7,71,0.7299219800914717,significant
+historical decisions,0.7,72,0.6759154432482709,significant
+historical decisions,0.7,73,0.7214720145099891,significant
+historical decisions,0.7,74,0.6921531409913468,significant
+historical decisions,0.7,75,0.7224394610639712,significant
+historical decisions,0.7,76,0.6831286599955055,significant
+historical decisions,0.7,77,0.6921923019045584,significant
+historical decisions,0.7,78,0.7262331088638122,significant
+historical decisions,0.7,79,0.6922499740323317,significant
+historical decisions,0.7,80,0.6868456008751368,significant
+historical decisions,0.7,81,0.6840404237977049,significant
+historical decisions,0.7,82,0.687119461158626,significant
+historical decisions,0.7,83,0.7045252045394563,significant
+historical decisions,0.7,84,0.6976664117016323,significant
+historical decisions,0.7,85,0.7263034335534801,significant
+historical decisions,0.7,86,0.717725120439048,significant
+historical decisions,0.7,87,0.6697381521306252,significant
+historical decisions,0.7,88,0.6925240667124776,significant
+historical decisions,0.7,89,0.7028056112224449,significant
+historical decisions,0.7,90,0.723481158049264,significant
+historical decisions,0.7,91,0.6988480338913728,significant
+historical decisions,0.7,92,0.7431457145312268,significant
+historical decisions,0.7,93,0.6846559198330144,significant
+historical decisions,0.7,94,0.7348473621319234,significant
+historical decisions,0.7,95,0.7160226463747101,significant
+historical decisions,0.7,96,0.7257250314888556,significant
+historical decisions,0.7,97,0.7028428761705524,significant
+historical decisions,0.7,98,0.6874918915959441,significant
+historical decisions,0.7,99,0.6940923609094697,significant
+"LR model, no gender",1.0,0,0.9879413580246913,ok
+"LR model, no gender",1.0,1,1.0503089458738244,ok
+"LR model, no gender",1.0,2,0.9864238410596027,ok
+"LR model, no gender",1.0,3,0.9775240043515278,ok
+"LR model, no gender",1.0,4,1.0142073778664007,ok
+"LR model, no gender",1.0,5,1.0063100549790278,ok
+"LR model, no gender",1.0,6,0.9472334020483624,ok
+"LR model, no gender",1.0,7,0.9808091838909012,ok
+"LR model, no gender",1.0,8,0.8644458578470344,ok
+"LR model, no gender",1.0,9,1.0782051770014083,ok
+"LR model, no gender",1.0,10,0.9950996361115925,ok
+"LR model, no gender",1.0,11,1.0204626717787446,ok
+"LR model, no gender",1.0,12,0.8971270897581561,ok
+"LR model, no gender",1.0,13,0.9873456590600554,ok
+"LR model, no gender",1.0,14,0.9614435975367186,ok
+"LR model, no gender",1.0,15,1.108117182104213,ok
+"LR model, no gender",1.0,16,1.0166141310034529,ok
+"LR model, no gender",1.0,17,0.9351071999597135,ok
+"LR model, no gender",1.0,18,1.062125748502994,ok
+"LR model, no gender",1.0,19,0.9049333354076886,ok
+"LR model, no gender",0.85,0,0.9526161971830986,ok
+"LR model, no gender",0.85,1,1.1044265593561369,ok
+"LR model, no gender",0.85,2,0.9217035217035218,ok
+"LR model, no gender",0.85,3,0.8179931677455907,ok
+"LR model, no gender",0.85,4,0.8942251260403188,ok
+"LR model, no gender",0.85,5,1.0871089444839401,ok
+"LR model, no gender",0.85,6,0.844202006945014,ok
+"LR model, no gender",0.85,7,1.0471214136424094,ok
+"LR model, no gender",0.85,8,0.8992603396187102,ok
+"LR model, no gender",0.85,9,1.0509688882801234,ok
+"LR model, no gender",0.85,10,0.9086327695826804,ok
+"LR model, no gender",0.85,11,0.959956450734894,ok
+"LR model, no gender",0.85,12,0.8422224297432529,ok
+"LR model, no gender",0.85,13,1.022938069447445,ok
+"LR model, no gender",0.85,14,0.8189570373184448,ok
+"LR model, no gender",0.85,15,0.8958853674312155,ok
+"LR model, no gender",0.85,16,1.0366480363104393,ok
+"LR model, no gender",0.85,17,0.9548975812058897,ok
+"LR model, no gender",0.85,18,0.9283446529759274,ok
+"LR model, no gender",0.85,19,0.8754664411164734,ok
+"LR model, no gender",0.7,0,0.9304094009976362,ok
+"LR model, no gender",0.7,1,0.9127492226083774,ok
+"LR model, no gender",0.7,2,0.9002739726027397,ok
+"LR model, no gender",0.7,3,0.8861966195803053,ok
+"LR model, no gender",0.7,4,0.868668256832877,ok
+"LR model, no gender",0.7,5,1.0605647078108351,ok
+"LR model, no gender",0.7,6,0.9020005965081331,ok
+"LR model, no gender",0.7,7,1.0071083447365552,ok
+"LR model, no gender",0.7,8,0.8695292678506704,ok
+"LR model, no gender",0.7,9,0.785029270630065,possible
+"LR model, no gender",0.7,10,0.9220016431969734,ok
+"LR model, no gender",0.7,11,0.9133227797279004,ok
+"LR model, no gender",0.7,12,0.8817787041862082,ok
+"LR model, no gender",0.7,13,0.8995342205674308,ok
+"LR model, no gender",0.7,14,0.8886450605232332,ok
+"LR model, no gender",0.7,15,0.8922426703051684,ok
+"LR model, no gender",0.7,16,1.043160012258465,ok
+"LR model, no gender",0.7,17,0.8379799352635062,ok
+"LR model, no gender",0.7,18,0.9158095768595698,ok
+"LR model, no gender",0.7,19,0.8872544540886249,ok
+"LR model, sees gender",1.0,0,1.0033105590062112,ok
+"LR model, sees gender",1.0,1,1.0145558666685428,ok
+"LR model, sees gender",1.0,2,0.9864238410596027,ok
+"LR model, sees gender",1.0,3,0.9631441063390848,ok
+"LR model, sees gender",1.0,4,0.9659177806386665,ok
+"LR model, sees gender",1.0,5,1.0299252463472648,ok
+"LR model, sees gender",1.0,6,0.9472334020483624,ok
+"LR model, sees gender",1.0,7,0.9199042354406727,ok
+"LR model, sees gender",1.0,8,0.9149179390871235,ok
+"LR model, sees gender",1.0,9,1.1962480816105443,ok
+"LR model, sees gender",1.0,10,1.0089204643909202,ok
+"LR model, sees gender",1.0,11,1.125748502994012,ok
+"LR model, sees gender",1.0,12,0.98,ok
+"LR model, sees gender",1.0,13,0.9809134397827912,ok
+"LR model, sees gender",1.0,14,1.0561871785390122,ok
+"LR model, sees gender",1.0,15,1.1740844958782497,ok
+"LR model, sees gender",1.0,16,0.9023820042706723,ok
+"LR model, sees gender",1.0,17,0.9658249611865994,ok
+"LR model, sees gender",1.0,18,1.160278127954617,ok
+"LR model, sees gender",1.0,19,0.8476979492054869,ok
+"LR model, sees gender",0.85,0,0.6925060240963856,significant
+"LR model, sees gender",0.85,1,0.6881887350593627,significant
+"LR model, sees gender",0.85,2,0.7521221221221223,possible
+"LR model, sees gender",0.85,3,0.6112987905643545,significant
+"LR model, sees gender",0.85,4,0.673481153982143,significant
+"LR model, sees gender",0.85,5,0.860604001276784,ok
+"LR model, sees gender",0.85,6,0.6102550995569835,significant
+"LR model, sees gender",0.85,7,0.6761133603238867,significant
+"LR model, sees gender",0.85,8,0.64866038316117,significant
+"LR model, sees gender",0.85,9,0.8704447925890607,ok
+"LR model, sees gender",0.85,10,0.6460721518037951,significant
+"LR model, sees gender",0.85,11,0.7491328023564521,possible
+"LR model, sees gender",0.85,12,0.7228095825616101,possible
+"LR model, sees gender",0.85,13,0.7253770361235291,possible
+"LR model, sees gender",0.85,14,0.6699455020894939,significant
+"LR model, sees gender",0.85,15,0.7308808749630505,possible
+"LR model, sees gender",0.85,16,0.6696487740225314,significant
+"LR model, sees gender",0.85,17,0.671964076123407,significant
+"LR model, sees gender",0.85,18,0.7590915729516575,possible
+"LR model, sees gender",0.85,19,0.6123466494483591,significant
+"LR model, sees gender",0.7,0,0.38305367682222285,significant
+"LR model, sees gender",0.7,1,0.3841253324697526,significant
+"LR model, sees gender",0.7,2,0.43241025641025643,significant
+"LR model, sees gender",0.7,3,0.3445835131635736,significant
+"LR model, sees gender",0.7,4,0.3742571677066066,significant
+"LR model, sees gender",0.7,5,0.5137755102040816,significant
+"LR model, sees gender",0.7,6,0.330991243319812,significant
+"LR model, sees gender",0.7,7,0.4485756697533046,significant
+"LR model, sees gender",0.7,8,0.3910019885108264,significant
+"LR model, sees gender",0.7,9,0.4517367787191785,significant
+"LR model, sees gender",0.7,10,0.41387371640812765,significant
+"LR model, sees gender",0.7,11,0.4405974376034256,significant
+"LR model, sees gender",0.7,12,0.46648895658796646,significant
+"LR model, sees gender",0.7,13,0.4272139175186267,significant
+"LR model, sees gender",0.7,14,0.4235387962291515,significant
+"LR model, sees gender",0.7,15,0.5171656602339428,significant
+"LR model, sees gender",0.7,16,0.44723114305619277,significant
+"LR model, sees gender",0.7,17,0.3516288566844778,significant
+"LR model, sees gender",0.7,18,0.5170488039465111,significant
+"LR model, sees gender",0.7,19,0.36424711156862477,significant
