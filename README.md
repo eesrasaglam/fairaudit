@@ -3,6 +3,8 @@
 AIN 4311 Special Topics in Artificial Intelligence Engineering – term project
 Esra Sağlam (2200421), Bahçeşehir University
 
+**Live demo:** https://fairaudit-2200421.streamlit.app
+
 A model-agnostic tool that audits a hiring model using only its decisions. It computes five
 fairness metrics with bootstrap confidence intervals, flags significant bias, analyses
 intersectional subgroups, explains the disparities with group-wise SHAP values, and presents the
